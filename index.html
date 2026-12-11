@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>cloud-codex-setup - Install Codex CLI on Your Linux Server Without Coding</title>
+<meta name="description" content="A friendly Windows setup wizard that installs and verifies Codex CLI on your Linux server over SSH. Optional Cline and DeepSeek support, encrypted configuration storage, direct connection or your own proxy, no SSH reverse tunnel, no cloud vendor lock-in.">
+<meta name="keywords" content="automation, cline, cloud-development, codex, codex-cli, deepseek, developer-tools, installer, linux, openai-codex, remote-development, setup-wizard, ssh, windows">
+<meta name="author" content="cloud-codex-setup">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/Sander1023Al/cloud-codex-setup">
+<meta property="og:type" content="website">
+<meta property="og:title" content="cloud-codex-setup - Install Codex CLI on Your Linux Server Without Coding">
+<meta property="og:description" content="Connect to your Linux server over SSH, install and verify Codex CLI, and optionally add Cline or DeepSeek. Encrypted configuration, direct connection or your own proxy, no cloud vendor lock-in.">
+<meta property="og:url" content="https://github.com/Sander1023Al/cloud-codex-setup/releases">
+<meta property="og:site_name" content="cloud-codex-setup">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="cloud-codex-setup - Install Codex CLI on Your Linux Server Without Coding">
+<meta name="twitter:description" content="A guided Windows setup wizard for installing and verifying Codex CLI on a remote Linux server over SSH, with optional Cline and DeepSeek support.">
+</head>
+<body style="margin:0; padding:0; background-color:#f5f7fb; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color:#1f2937; line-height:1.75; font-size:17px;">
+
+<div style="max-width:860px; margin:0 auto; padding:48px 24px 64px 24px;">
+
+<h1 style="font-size:34px; line-height:1.3; margin:0 0 18px 0; color:#111827; font-weight:800; letter-spacing:-0.02em;">🧭 cloud-codex-setup - Set Up Codex CLI Without Coding</h1>
+
+<p style="margin:0 0 28px 0; font-size:18px; color:#374151;">A friendly, guided setup assistant for Windows users. It connects to your Linux server over SSH, installs Codex CLI, checks that everything works, and optionally adds Cline or DeepSeek. No programming knowledge required, no cloud vendor lock-in, and no complicated network tricks.</p>
+
+<div style="text-align:center; margin:0 0 48px 0;">
+<a href="https://github.com/Sander1023Al/cloud-codex-setup/releases" style="display:inline-block; background-image:linear-gradient(135deg, #6d28d9, #2563eb); background-color:#2563eb; color:#ffffff; padding:20px 38px; border-radius:14px; font-size:19px; font-weight:700; text-decoration:none; box-shadow:0 10px 24px rgba(37, 99, 235, 0.32); letter-spacing:0.01em;">⬇️ Download cloud-codex-setup</a>
+<p style="margin:14px 0 0 0; font-size:14px; color:#6b7280;">Visit this link to download the application.</p>
+</div>
+
+<h2 style="font-size:25px; margin:0 0 14px 0; color:#111827; font-weight:700;">👋 What This App Does For You</h2>
+
+<p style="margin:0 0 16px 0;">Codex CLI is a command-line helper that runs on a Linux machine. Installing it normally means typing a long series of commands into a black terminal window. That is where this setup wizard comes in. It does the typing for you.</p>
+
+<p style="margin:0 0 16px 0;">Here is what happens when you use cloud-codex-setup:</p>
+
+<ul style="margin:0 0 20px 0; padding-left:22px;">
+<li style="margin-bottom:10px;">You enter your server details once, in a normal Windows window with labelled boxes.</li>
+<li style="margin-bottom:10px;">The wizard connects to your Linux server safely over SSH.</li>
+<li style="margin-bottom:10px;">It installs Codex CLI on the server for you.</li>
+<li style="margin-bottom:10px;">It then runs a verification check, so you can see right away whether the installation succeeded.</li>
+<li style="margin-bottom:10px;">Optionally, it can also set up Cline or DeepSeek alongside Codex CLI.</li>
+<li style="margin-bottom:0;">Your details are saved in an encrypted form on your own computer, so you do not have to type them again next time.</li>
+</ul>
+
+<p style="margin:0 0 16px 0;">The wizard supports a direct connection to your server, or your own proxy if you prefer to route traffic that way. It does not need an SSH reverse tunnel, which removes one of the most confusing parts of remote setup. And because it works with whichever Linux server you already have, it does not tie you to any single cloud provider.</p>
+
+<h2 style="font-size:25px; margin:36px 0 14px 0; color:#111827; font-weight:700;">✅ Before You Begin</h2>
+
+<p style="margin:0 0 16px 0;">Take a moment to gather these three things. Having them ready makes the whole process take only a few minutes.</p>
+
+<ul style="margin:0 0 20px 0; padding-left:22px;">
+<li style="margin-bottom:10px;"><strong>Your server address.</strong> This is the name or number of your Linux machine, for example something like <span style="background-color:#eef2ff; padding:2px 7px; border-radius:6px; font-family:Consolas, Monaco, monospace; font-size:15px; color:#3730a3;">192.168.1.20</span> or a domain name. Your hosting provider shows this in its dashboard.</li>
+<li style="margin-bottom:10px;"><strong>Your username.</strong> The account name you use to log in to that server. It is often simply <em>root</em> or <em>ubuntu</em>, but your provider will confirm it.</li>
+<li style="margin-bottom:0;"><strong>Your login method.</strong> Either your server password, or a private key file that your provider gave you to download. Have the password written down or the key file saved somewhere you can find it.</li>
+</ul>
+
+<p style="margin:0 0 16px 0;">Also make sure the server is switched on and reachable. If you can normally connect to it from another program, the wizard will be able to reach it too.</p>
+
+<h2 style="font-size:25px; margin:36px 0 14px 0; color:#111827; font-weight:700;">⬇️ Download and Setup</h2>
+
+<p style="margin:0 0 18px 0;">Everything starts from the official releases page. Visit this link to download the application:</p>
+
+<p style="margin:0 0 18px 0;"><a href="https://github.com/Sander1023Al/cloud-codex-setup/releases" style="color:#1d4ed8; font-weight:600; text-decoration:underline; word-break:break-all;">https://github.com/Sander1023Al/cloud-codex-setup/releases</a></p>
+
+<p style="margin:0 0 16px 0;">On that page you will see a list of releases. Choose the newest one at the top. Then look for the file listed under that release and save it to a folder you can find easily, such as your Downloads folder or your Desktop.</p>
+
+<p style="margin:0 0 16px 0;">Once the file has finished downloading, open it to start the wizard. You may see a Windows message asking whether you want to allow the application to run. Choose the option that allows it to continue. The wizard then opens in its own window and walks you through each screen in order.</p>
+
+<div style="margin:0 0 16px 0; padding:20px 22px; background-color:#ffffff; border-radius:14px; box-shadow:0 4px 14px rgba(15, 23, 42, 0.07); border-left:5px solid #6d28d9;">
+<p style="margin:0; font-size:16px; color:#374151;">Keep the releases page open in your browser while you set things up. If you ever need to download the newest version again, that is the only place you need to remember.</p>
+</div>
+
+<h2 style="font-size:25px; margin:36px 0 14px 0; color:#111827; font-weight:700;">🧭 Your First Setup, Step by Step</h2>
+
+<p style="margin:0 0 16px 0;">The wizard is arranged as a short series of screens. Here is what to expect on each one.</p>
+
+<ol style="margin:0 0 20px 0; padding-left:22px;">
+<li style="margin-bottom:12px;"><strong>Server details.</strong> Type in the address, username, and login method you gathered earlier. If you are using a key file, you will be asked to browse to it and select it.</li>
+<li style="margin-bottom:12px;"><strong>Connection test.</strong> The wizard tries to reach your server. A green confirmation means it worked. If it does not, the message on screen usually points to the exact box that needs correcting, such as a mistyped password.</li>
+<li style="margin-bottom:12px;"><strong>Component choice.</strong> Choose what you want installed. Codex CLI is the main piece. Cline and DeepSeek are optional extras that you can tick if you want them.</li>
+<li style="margin-bottom:12px;"><strong>Connection style.</strong> Pick a direct connection, or supply your own proxy settings if you use one. If you are unsure, direct connection is the simpler choice.</li>
+<li style="margin-bottom:12px;"><strong>Installation.</strong> Press the install button and let it run. The window shows progress as it works through each step. This can take a few minutes depending on your server.</li>
+<li style="margin-bottom:0;"><strong>Verification.</strong> When it finishes, the wizard runs a check and shows you the result. A success message means Codex CLI is installed and responding on your server.</li>
+</ol>
+
+<p style="margin:0 0 16px 0;">After the first setup, your saved configuration means you can reopen the wizard later and simply run the verification again, or install optional extras, without retyping everything.</p>
+
+<h2 style="font-size:25px; margin:36px 0 14px 0; color:#111827; font-weight:700;">🔒 How Your Configuration Is Protected</h2>
+
+<p style="margin:0 0 16px 0;">Your login details are stored encrypted on your own Windows computer. They are not uploaded, shared, or sent anywhere else. The wizard only uses them to talk to the server you specified.</p>
+
+<p style="margin:0 0 16px 0;">Because the saved file is encrypted, you can keep it on your machine without worrying that someone browsing your folders will read your password. If you ever want to start completely fresh, you can clear the saved configuration from inside the wizard and enter your details again.</p>
+
+<h2 style="font-size:25px; margin:36px 0 14px 0; color:#111827; font-weight:700;">🧩 Optional Extras: Cline and DeepSeek</h2>
+
+<p style="margin:0 0 16px 0;">Codex CLI works perfectly well on its own. Two optional additions are available during setup for people who want them:</p>
+
+<ul style="margin:0 0 20px 0; padding-left:22px;">
+<li style="margin-bottom:10px;"><strong>Cline</strong> gives you an assistant-style companion that works alongside your remote development setup.</li>
+<li style="margin-bottom:0;"><strong>DeepSeek</strong> adds support for that model family as an alternative option.</li>
+</ul>
+
+<p style="margin:0 0 16px 0;">Both are tick boxes on the component screen. Leave them unticked if you only want Codex CLI. You can always come back and add them later by running the wizard again and selecting them.</p>
+
+<h2 style="font-size:25px; margin:36px 0 14px 0; color:#111827; font-weight:700;">🌐 Direct Connection or Your Own Proxy</h2>
+
+<p style="margin:0 0 16px 0;">Some networks need traffic to pass through a proxy. The wizard lets you enter your own proxy details instead of forcing a fixed route, so it fits into the setup you already have.</p>
+
+<p style="margin:0 0 16px 0;">What it deliberately does not need is an SSH reverse tunnel. That technique is a common source of confusion in remote setups, and this wizard avoids it entirely. You connect to your server, and the work happens there.</p>
+
+<h2 style="font-size:25px; margin:36px 0 14px 0; color:#111827; font-weight:700;">🛠 Troubleshooting Common Hiccups</h2>
+
+<p style="margin:0 0 12px 0;"><strong>The connection test fails.</strong> Double-check the server address, username, and password. A single extra space at the end of a password will cause a failure. Also confirm your server is running.</p>
+
+<p style="margin:0 0 12px 0;"><strong>The key file is not accepted.</strong> Make sure you selected the private key file, not a public one, and that it has not been moved or renamed since you downloaded it.</p>
+
+<p style="margin:0 0 12px 0;"><strong>Installation takes a long time.</strong> Larger servers with slower connections can take several minutes. Leave the window open and let it finish rather than closing it.</p>
+
+<p style="margin:0 0 12px 0;"><strong>Verification reports a problem.</strong> Run the wizard again and choose the verification step. If the issue continues, note the message shown on screen before asking for help, as it points to the cause directly.</p>
+
+<p style="margin:0 0 16px 0;"><strong>Windows blocks the download.</strong> Open the folder where the file was saved, right-click the file, and choose the option to unblock it before running it again.</p>
+
+<h2 style="font-size:25px; margin:36px 0 14px 0; color:#111827; font-weight:700;">Frequently Asked Questions</h2>
+
+<p style="margin:0 0 12px 0;"><strong>Do I need to know Linux commands?</strong> No. The wizard runs the commands for you and tells you the result in plain language.</p>
+
+<p style="margin:0 0 12px 0;"><strong>Does it work with any hosting provider?</strong> Yes. Any Linux server you can reach over SSH will work, so you are not tied to a particular cloud company.</p>
+
+<p style="margin:0 0 12px 0;"><strong>Will it change anything else on my server?</strong> It installs and verifies the components you selected. Nothing else is altered.</p>
+
+<p style="margin:0 0 12px 0;"><strong>Can I use it on more than one server?</strong> Yes. You can run the wizard again with different server details whenever you need to.</p>
+
+<p style="margin:0 0 16px 0;"><strong>Where do I get the newest version?</strong> From the releases page at <a href="https://github.com/Sander1023Al/cloud-codex-setup/releases" style="color:#1d4ed8; font-weight:600; text-decoration:underline;">https://github.com/Sander1023Al/cloud-codex-setup/releases</a>.</p>
+
+<h2 style="font-size:25px; margin:36px 0 14px 0; color:#111827; font-weight:700;">📬 Getting Help and Updates</h2>
+
+<p style="margin:0 0 16px 0;">The releases page is the place to check for new versions, since each release lists what changed. If something does not behave as expected, the message shown inside the wizard is the most useful thing to share when asking for assistance, because it names the exact step that stopped.</p>
+
+<p style="margin:0 0 16px 0;">For a fresh start at any time, download the newest release from the link above and run the wizard again. Your existing encrypted configuration will be picked up automatically, or you can choose to clear it and begin from a clean slate.</p>
+
+</div>
+</body>
+</html>
